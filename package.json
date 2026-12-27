@@ -1,0 +1,26 @@
+{
+  "name": "quartz-fieldcharts",
+  "version": "1.0.0",
+  "description": "Interactive D3 charts in Markdown",
+  "main": "index.ts",
+  "scripts": {
+    "test": "node --test chart.test.mjs",
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "Kinnari",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "d3-array": "^3.2.5",
+    "d3-axis": "^3.0.1",
+    "d3-scale": "^4.0.3",
+    "d3-selection": "^3.0.1",
+    "d3-shape": "^3.2.1",
+    "d3-zoom": "^3.0.1",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "private": true
+}
